@@ -1,0 +1,100 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Chinara",
+      "email": "test@mail.com",
+      "pass": "1234"
+    },
+    {
+      "id": "19e1",
+      "name": "chinara",
+      "email": "chinara@gmail.com",
+      "pass": "1234"
+    },
+    {
+      "id": "98f6",
+      "name": "chinara",
+      "email": "chinara@gmail.com",
+      "pass": "1234"
+    },
+    {
+      "id": "7036",
+      "name": "chinara",
+      "email": "chinara@gmail.com",
+      "pass": "1234"
+    },
+    {
+      "id": "b462",
+      "name": "chinara",
+      "email": "chinara@gmail.com",
+      "pass": "1234"
+    },
+    {
+      "id": "33da",
+      "name": "chinara",
+      "email": "chinara@gmail.com",
+      "pass": "1234"
+    },
+    {
+      "id": "9157",
+      "name": "chinara",
+      "email": "chinara@gmail.com",
+      "pass": "1234"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Qara Hoodi",
+      "price": 45,
+      "category": "hoodie",
+      "size": [
+        "S",
+        "M",
+        "L"
+      ],
+      "image": "images/hoodie.avif",
+      "description": "Rahat və isti qara hoodi."
+    },
+    {
+      "id": "2",
+      "title": "Ağ T-shirt",
+      "price": 25,
+      "category": "tshirt",
+      "size": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "images/tshirt.avif",
+      "description": "Sadə və gündəlik ağ t-shirt."
+    },
+    {
+      "id": "3",
+      "title": "Göy T-shirt",
+      "price": 30,
+      "category": "tshirt",
+      "size": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "images/hoodie2.webp",
+      "description": "Rahat və komfortlu."
+    },
+    {
+      "id": "4",
+      "title": "T-Shirt",
+      "price": 25,
+      "category": "tshirt",
+      "size": [
+        "M",
+        "L",
+        "XL"
+      ],
+      "image": "images/tshirt.avif",
+      "description": "Sadə və gündəlik ağ t-shirt."
+    }
+  ]
+}
